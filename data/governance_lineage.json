@@ -1,0 +1,28 @@
+{
+    "project": "Healthcare_Optimizer",
+    "owner": "Shrey",
+    "compliance": "HIPAA_Compliant_Masking",
+    "transformations": [
+        {
+            "step": "Bronze",
+            "action": "Raw JPEG Ingestion",
+            "source": "Local Disk"
+        },
+        {
+            "step": "Silver",
+            "action": "ML Anomaly Detection",
+            "algo": "Isolation Forest"
+        },
+        {
+            "step": "Silver",
+            "action": "Cost Optimization",
+            "tiering": "Hot/Cold Logic"
+        },
+        {
+            "step": "Gold",
+            "action": "Spark SQL Aggregation",
+            "output": "Diagnosis_Report.csv"
+        }
+    ],
+    "status": "Verified"
+}

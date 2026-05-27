@@ -1,0 +1,1257 @@
+{
+  "baseline": {
+    "avg_time": 0.14616214752197265,
+    "p50_time": 0.14352726936340332,
+    "p95_time": 0.19909453392028809,
+    "min_time": 0.10468912124633789,
+    "max_time": 0.29139018058776855,
+    "total_time": 14.616214752197266,
+    "fast_queries_count": 0,
+    "detailed_results": [
+      {
+        "query_id": 0,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.13176798820495605,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 1,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.130723237991333,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 2,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.10468912124633789,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 3,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.13389372825622559,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 4,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.1153409481048584,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 5,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.13051342964172363,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 6,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.13292384147644043,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 7,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.11987972259521484,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 8,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.11488199234008789,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 9,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.11758899688720703,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 10,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.13045430183410645,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 11,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.1272728443145752,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 12,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.12855887413024902,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 13,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.12789058685302734,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 14,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.280322790145874,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 15,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.29139018058776855,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 16,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.19909453392028809,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 17,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.17252564430236816,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 18,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.1583559513092041,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 19,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.2563188076019287,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 20,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.153609037399292,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 21,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.14825773239135742,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 22,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.14019203186035156,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 23,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.13376927375793457,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 24,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.11537694931030273,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 25,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.12606334686279297,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 26,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.1318359375,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 27,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.11878085136413574,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 28,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.16218233108520508,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 29,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.18937015533447266,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 30,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.14586448669433594,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 31,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.12084650993347168,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 32,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.1232140064239502,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 33,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.12828850746154785,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 34,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.1157076358795166,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 35,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.14667463302612305,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 36,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.16144251823425293,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 37,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.17478179931640625,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 38,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.14931678771972656,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 39,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.12972426414489746,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 40,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.11021256446838379,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 41,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.12595915794372559,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 42,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.1402730941772461,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 43,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.15184926986694336,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 44,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.14036822319030762,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 45,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.14214587211608887,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 46,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.14892005920410156,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 47,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.13622164726257324,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 48,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.1362290382385254,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 49,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.14487528800964355,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 50,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.13413572311401367,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 51,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.13175129890441895,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 52,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.13127684593200684,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 53,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.13416218757629395,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 54,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.12377500534057617,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 55,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.11591529846191406,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 56,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.11145210266113281,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 57,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.1595304012298584,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 58,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.16355252265930176,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 59,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.1351456642150879,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 60,
+        "query_type": "patient_lookup",
+        "execution_time": 0.12736940383911133,
+        "rows_returned": 461
+      },
+      {
+        "query_id": 61,
+        "query_type": "patient_lookup",
+        "execution_time": 0.10570192337036133,
+        "rows_returned": 2456
+      },
+      {
+        "query_id": 62,
+        "query_type": "patient_lookup",
+        "execution_time": 0.13376951217651367,
+        "rows_returned": 2456
+      },
+      {
+        "query_id": 63,
+        "query_type": "patient_lookup",
+        "execution_time": 0.12335681915283203,
+        "rows_returned": 628
+      },
+      {
+        "query_id": 64,
+        "query_type": "patient_lookup",
+        "execution_time": 0.11085772514343262,
+        "rows_returned": 2456
+      },
+      {
+        "query_id": 65,
+        "query_type": "patient_lookup",
+        "execution_time": 0.12664484977722168,
+        "rows_returned": 2456
+      },
+      {
+        "query_id": 66,
+        "query_type": "patient_lookup",
+        "execution_time": 0.1473863124847412,
+        "rows_returned": 447
+      },
+      {
+        "query_id": 67,
+        "query_type": "patient_lookup",
+        "execution_time": 0.1597728729248047,
+        "rows_returned": 447
+      },
+      {
+        "query_id": 68,
+        "query_type": "patient_lookup",
+        "execution_time": 0.13292455673217773,
+        "rows_returned": 461
+      },
+      {
+        "query_id": 69,
+        "query_type": "patient_lookup",
+        "execution_time": 0.14972805976867676,
+        "rows_returned": 2456
+      },
+      {
+        "query_id": 70,
+        "query_type": "patient_lookup",
+        "execution_time": 0.14645886421203613,
+        "rows_returned": 461
+      },
+      {
+        "query_id": 71,
+        "query_type": "patient_lookup",
+        "execution_time": 0.1490325927734375,
+        "rows_returned": 628
+      },
+      {
+        "query_id": 72,
+        "query_type": "patient_lookup",
+        "execution_time": 0.14352726936340332,
+        "rows_returned": 628
+      },
+      {
+        "query_id": 73,
+        "query_type": "patient_lookup",
+        "execution_time": 0.11593103408813477,
+        "rows_returned": 628
+      },
+      {
+        "query_id": 74,
+        "query_type": "patient_lookup",
+        "execution_time": 0.11820292472839355,
+        "rows_returned": 461
+      },
+      {
+        "query_id": 75,
+        "query_type": "patient_lookup",
+        "execution_time": 0.12436151504516602,
+        "rows_returned": 628
+      },
+      {
+        "query_id": 76,
+        "query_type": "patient_lookup",
+        "execution_time": 0.16398072242736816,
+        "rows_returned": 2456
+      },
+      {
+        "query_id": 77,
+        "query_type": "patient_lookup",
+        "execution_time": 0.1475522518157959,
+        "rows_returned": 628
+      },
+      {
+        "query_id": 78,
+        "query_type": "patient_lookup",
+        "execution_time": 0.1451423168182373,
+        "rows_returned": 628
+      },
+      {
+        "query_id": 79,
+        "query_type": "patient_lookup",
+        "execution_time": 0.16267156600952148,
+        "rows_returned": 628
+      },
+      {
+        "query_id": 80,
+        "query_type": "aggregation",
+        "execution_time": 0.16405320167541504,
+        "rows_returned": 2
+      },
+      {
+        "query_id": 81,
+        "query_type": "aggregation",
+        "execution_time": 0.1548151969909668,
+        "rows_returned": 2
+      },
+      {
+        "query_id": 82,
+        "query_type": "aggregation",
+        "execution_time": 0.17148804664611816,
+        "rows_returned": 2
+      },
+      {
+        "query_id": 83,
+        "query_type": "aggregation",
+        "execution_time": 0.2007310390472412,
+        "rows_returned": 2
+      },
+      {
+        "query_id": 84,
+        "query_type": "aggregation",
+        "execution_time": 0.16988372802734375,
+        "rows_returned": 2
+      },
+      {
+        "query_id": 85,
+        "query_type": "aggregation",
+        "execution_time": 0.1851952075958252,
+        "rows_returned": 2
+      },
+      {
+        "query_id": 86,
+        "query_type": "aggregation",
+        "execution_time": 0.17945265769958496,
+        "rows_returned": 2
+      },
+      {
+        "query_id": 87,
+        "query_type": "aggregation",
+        "execution_time": 0.17380762100219727,
+        "rows_returned": 2
+      },
+      {
+        "query_id": 88,
+        "query_type": "aggregation",
+        "execution_time": 0.17971372604370117,
+        "rows_returned": 2
+      },
+      {
+        "query_id": 89,
+        "query_type": "aggregation",
+        "execution_time": 0.15185546875,
+        "rows_returned": 2
+      },
+      {
+        "query_id": 90,
+        "query_type": "aggregation",
+        "execution_time": 0.15293240547180176,
+        "rows_returned": 2
+      },
+      {
+        "query_id": 91,
+        "query_type": "aggregation",
+        "execution_time": 0.14500641822814941,
+        "rows_returned": 2
+      },
+      {
+        "query_id": 92,
+        "query_type": "aggregation",
+        "execution_time": 0.14656758308410645,
+        "rows_returned": 2
+      },
+      {
+        "query_id": 93,
+        "query_type": "aggregation",
+        "execution_time": 0.15355896949768066,
+        "rows_returned": 2
+      },
+      {
+        "query_id": 94,
+        "query_type": "aggregation",
+        "execution_time": 0.1587388515472412,
+        "rows_returned": 2
+      },
+      {
+        "query_id": 95,
+        "query_type": "aggregation",
+        "execution_time": 0.15035152435302734,
+        "rows_returned": 2
+      },
+      {
+        "query_id": 96,
+        "query_type": "aggregation",
+        "execution_time": 0.1472311019897461,
+        "rows_returned": 2
+      },
+      {
+        "query_id": 97,
+        "query_type": "aggregation",
+        "execution_time": 0.1529855728149414,
+        "rows_returned": 2
+      },
+      {
+        "query_id": 98,
+        "query_type": "aggregation",
+        "execution_time": 0.15534043312072754,
+        "rows_returned": 2
+      },
+      {
+        "query_id": 99,
+        "query_type": "aggregation",
+        "execution_time": 0.1506953239440918,
+        "rows_returned": 2
+      }
+    ]
+  },
+  "optimized": {
+    "avg_time": 0.05744144916534424,
+    "p50_time": 0.047722578048706055,
+    "p95_time": 0.09601330757141113,
+    "min_time": 0.028865337371826172,
+    "max_time": 0.12440633773803711,
+    "total_time": 5.744144916534424,
+    "fast_queries_count": 97,
+    "detailed_results": [
+      {
+        "query_id": 0,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.03575944900512695,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 1,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.03397846221923828,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 2,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.03866434097290039,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 3,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.0384671688079834,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 4,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.04250073432922363,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 5,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.04079937934875488,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 6,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.03535127639770508,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 7,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.03651714324951172,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 8,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.04268336296081543,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 9,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.037000179290771484,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 10,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.03868389129638672,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 11,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.03477048873901367,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 12,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.0357358455657959,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 13,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.03576397895812988,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 14,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.03482818603515625,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 15,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.04209494590759277,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 16,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.03430509567260742,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 17,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.033438682556152344,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 18,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.028865337371826172,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 19,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.05690884590148926,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 20,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.04675102233886719,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 21,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.03586173057556152,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 22,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.033614158630371094,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 23,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.032500505447387695,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 24,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.03182387351989746,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 25,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.03336477279663086,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 26,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.029185056686401367,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 27,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.038130760192871094,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 28,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.03380942344665527,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 29,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.04211592674255371,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 30,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.034570932388305664,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 31,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.0527799129486084,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 32,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.03691816329956055,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 33,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.03932690620422363,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 34,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.036133766174316406,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 35,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.03838205337524414,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 36,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.03787565231323242,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 37,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.04657626152038574,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 38,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.04663228988647461,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 39,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.042878150939941406,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 40,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.0750741958618164,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 41,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.03406214714050293,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 42,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.047600507736206055,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 43,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.0507814884185791,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 44,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.08969807624816895,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 45,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.09254145622253418,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 46,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.06708335876464844,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 47,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.12440633773803711,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 48,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.045279502868652344,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 49,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.03593945503234863,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 50,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.03431367874145508,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 51,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.036516427993774414,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 52,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.03991341590881348,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 53,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.04201197624206543,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 54,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.03671908378601074,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 55,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.04182267189025879,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 56,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.047722578048706055,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 57,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.04239630699157715,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 58,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.04555177688598633,
+        "rows_returned": 1123
+      },
+      {
+        "query_id": 59,
+        "query_type": "diagnosis_filter",
+        "execution_time": 0.050153255462646484,
+        "rows_returned": 3832
+      },
+      {
+        "query_id": 60,
+        "query_type": "patient_lookup",
+        "execution_time": 0.08501291275024414,
+        "rows_returned": 461
+      },
+      {
+        "query_id": 61,
+        "query_type": "patient_lookup",
+        "execution_time": 0.09601330757141113,
+        "rows_returned": 2456
+      },
+      {
+        "query_id": 62,
+        "query_type": "patient_lookup",
+        "execution_time": 0.08321905136108398,
+        "rows_returned": 2456
+      },
+      {
+        "query_id": 63,
+        "query_type": "patient_lookup",
+        "execution_time": 0.09871864318847656,
+        "rows_returned": 628
+      },
+      {
+        "query_id": 64,
+        "query_type": "patient_lookup",
+        "execution_time": 0.07546472549438477,
+        "rows_returned": 2456
+      },
+      {
+        "query_id": 65,
+        "query_type": "patient_lookup",
+        "execution_time": 0.07821965217590332,
+        "rows_returned": 2456
+      },
+      {
+        "query_id": 66,
+        "query_type": "patient_lookup",
+        "execution_time": 0.08451056480407715,
+        "rows_returned": 447
+      },
+      {
+        "query_id": 67,
+        "query_type": "patient_lookup",
+        "execution_time": 0.07581114768981934,
+        "rows_returned": 447
+      },
+      {
+        "query_id": 68,
+        "query_type": "patient_lookup",
+        "execution_time": 0.08350944519042969,
+        "rows_returned": 461
+      },
+      {
+        "query_id": 69,
+        "query_type": "patient_lookup",
+        "execution_time": 0.06927871704101562,
+        "rows_returned": 2456
+      },
+      {
+        "query_id": 70,
+        "query_type": "patient_lookup",
+        "execution_time": 0.07797527313232422,
+        "rows_returned": 461
+      },
+      {
+        "query_id": 71,
+        "query_type": "patient_lookup",
+        "execution_time": 0.07965493202209473,
+        "rows_returned": 628
+      },
+      {
+        "query_id": 72,
+        "query_type": "patient_lookup",
+        "execution_time": 0.07977151870727539,
+        "rows_returned": 628
+      },
+      {
+        "query_id": 73,
+        "query_type": "patient_lookup",
+        "execution_time": 0.0791788101196289,
+        "rows_returned": 628
+      },
+      {
+        "query_id": 74,
+        "query_type": "patient_lookup",
+        "execution_time": 0.10308074951171875,
+        "rows_returned": 461
+      },
+      {
+        "query_id": 75,
+        "query_type": "patient_lookup",
+        "execution_time": 0.09542012214660645,
+        "rows_returned": 628
+      },
+      {
+        "query_id": 76,
+        "query_type": "patient_lookup",
+        "execution_time": 0.08446979522705078,
+        "rows_returned": 2456
+      },
+      {
+        "query_id": 77,
+        "query_type": "patient_lookup",
+        "execution_time": 0.07010078430175781,
+        "rows_returned": 628
+      },
+      {
+        "query_id": 78,
+        "query_type": "patient_lookup",
+        "execution_time": 0.062331438064575195,
+        "rows_returned": 628
+      },
+      {
+        "query_id": 79,
+        "query_type": "patient_lookup",
+        "execution_time": 0.08239626884460449,
+        "rows_returned": 628
+      },
+      {
+        "query_id": 80,
+        "query_type": "aggregation",
+        "execution_time": 0.06370115280151367,
+        "rows_returned": 2
+      },
+      {
+        "query_id": 81,
+        "query_type": "aggregation",
+        "execution_time": 0.07420730590820312,
+        "rows_returned": 2
+      },
+      {
+        "query_id": 82,
+        "query_type": "aggregation",
+        "execution_time": 0.07601594924926758,
+        "rows_returned": 2
+      },
+      {
+        "query_id": 83,
+        "query_type": "aggregation",
+        "execution_time": 0.07267546653747559,
+        "rows_returned": 2
+      },
+      {
+        "query_id": 84,
+        "query_type": "aggregation",
+        "execution_time": 0.062454938888549805,
+        "rows_returned": 2
+      },
+      {
+        "query_id": 85,
+        "query_type": "aggregation",
+        "execution_time": 0.060665130615234375,
+        "rows_returned": 2
+      },
+      {
+        "query_id": 86,
+        "query_type": "aggregation",
+        "execution_time": 0.05875349044799805,
+        "rows_returned": 2
+      },
+      {
+        "query_id": 87,
+        "query_type": "aggregation",
+        "execution_time": 0.06795382499694824,
+        "rows_returned": 2
+      },
+      {
+        "query_id": 88,
+        "query_type": "aggregation",
+        "execution_time": 0.05884981155395508,
+        "rows_returned": 2
+      },
+      {
+        "query_id": 89,
+        "query_type": "aggregation",
+        "execution_time": 0.0597376823425293,
+        "rows_returned": 2
+      },
+      {
+        "query_id": 90,
+        "query_type": "aggregation",
+        "execution_time": 0.0661306381225586,
+        "rows_returned": 2
+      },
+      {
+        "query_id": 91,
+        "query_type": "aggregation",
+        "execution_time": 0.11568355560302734,
+        "rows_returned": 2
+      },
+      {
+        "query_id": 92,
+        "query_type": "aggregation",
+        "execution_time": 0.09209799766540527,
+        "rows_returned": 2
+      },
+      {
+        "query_id": 93,
+        "query_type": "aggregation",
+        "execution_time": 0.08440542221069336,
+        "rows_returned": 2
+      },
+      {
+        "query_id": 94,
+        "query_type": "aggregation",
+        "execution_time": 0.07391762733459473,
+        "rows_returned": 2
+      },
+      {
+        "query_id": 95,
+        "query_type": "aggregation",
+        "execution_time": 0.08899402618408203,
+        "rows_returned": 2
+      },
+      {
+        "query_id": 96,
+        "query_type": "aggregation",
+        "execution_time": 0.07480478286743164,
+        "rows_returned": 2
+      },
+      {
+        "query_id": 97,
+        "query_type": "aggregation",
+        "execution_time": 0.08736538887023926,
+        "rows_returned": 2
+      },
+      {
+        "query_id": 98,
+        "query_type": "aggregation",
+        "execution_time": 0.07933855056762695,
+        "rows_returned": 2
+      },
+      {
+        "query_id": 99,
+        "query_type": "aggregation",
+        "execution_time": 0.07631850242614746,
+        "rows_returned": 2
+      }
+    ]
+  },
+  "improvement": {
+    "speedup_factor": 2.5445414355972704,
+    "avg_improvement_pct": 60.70018801775676,
+    "p95_improvement_pct": 51.77501577725273,
+    "time_saved_seconds": 8.872069835662842,
+    "fast_queries_increase": 97
+  },
+  "data_layout": {
+    "before": {
+      "timestamp": "2026-05-02T18:22:21.264289",
+      "num_partitions": 21,
+      "total_records": 4955,
+      "num_files": 21,
+      "size_mb": 0.5279378890991211,
+      "records_per_partition": 235.95238095238096,
+      "diagnosis_distribution": {
+        "PNEUMONIA": 3832,
+        "NORMAL": 1123
+      }
+    },
+    "after": {
+      "timestamp": "2026-05-02T18:22:36.264444",
+      "num_partitions": 9,
+      "total_records": 4955,
+      "num_files": 9,
+      "size_mb": 0.4507913589477539,
+      "records_per_partition": 550.5555555555555,
+      "diagnosis_distribution": {
+        "PNEUMONIA": 3832,
+        "NORMAL": 1123
+      }
+    }
+  }
+}

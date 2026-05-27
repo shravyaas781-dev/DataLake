@@ -1,0 +1,3 @@
+diagnosis,total_patients,avg_file_size_mb,report_date
+PNEUMONIA,3832,0.08,2026-04-29
+NORMAL,1123,0.49,2026-04-29
